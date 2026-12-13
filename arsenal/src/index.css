@@ -524,3 +524,16 @@ td small{color:#9aa1aa}
 .equity-hover-halo{fill:rgba(22,133,255,.13);stroke:rgba(22,133,255,.18);stroke-width:1}
 .equity-hover-dot{fill:#1685ff;stroke:#fff;stroke-width:2.5;filter:drop-shadow(0 2px 4px rgba(22,133,255,.32))}
 .equity-hit-area{fill:transparent;pointer-events:all}
+
+
+/* Account-focused overview and HM2-ORB01 workspace */
+.heading-actions{display:flex;align-items:center;justify-content:flex-end;gap:12px;flex-wrap:wrap}
+.overview-account-picker{display:flex;flex-direction:column;gap:4px;min-width:190px;padding:9px 11px;border:1px solid #e4ebf4;border-radius:12px;background:rgba(255,255,255,.92);box-shadow:0 3px 12px rgba(25,38,55,.035)}
+.overview-account-picker>span{font-size:8px;font-weight:750;letter-spacing:.13em;color:#8a929d}
+.overview-account-picker select{width:100%;border:0;outline:0;background:transparent;color:#202832;font-size:11px;font-weight:700;cursor:pointer}
+.overview-account-picker small{font-size:8px;color:#9aa2ad}
+.hm2-breakdown-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:14px}
+.hm2-breakdown{min-width:0;padding:12px;border:1px solid #edf0f4;border-radius:12px;background:rgba(248,250,253,.7)}
+.hm2-breakdown> b{font-size:10px;color:#5f6975}
+.hm2-breakdown .compare-row{grid-template-columns:minmax(0,1fr) auto auto;gap:8px}
+@media(max-width:760px){.heading-actions{width:100%;justify-content:space-between;align-items:stretch}.overview-account-picker{flex:1;min-width:0}.heading-actions .account-chip{align-self:center}.hm2-breakdown-grid{grid-template-columns:1fr;gap:9px}}
